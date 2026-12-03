@@ -16,9 +16,12 @@
         "symfony/console": "^7.3.4",
         "webonyx/graphql-php": "^15.24"
     },
+    "suggest": {
+        "dagger/clients-core": "The core API client, at the same version"
+    },
     "autoload": {
         "psr-4": {
-            "Dagger\\": ["src/", "generated/"]
+            "Dagger\\": "src/"
         },
         "files": [
             "src/functions.php"
@@ -26,7 +29,8 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "Dagger\\Tests\\": "tests/"
+            "Dagger\\Tests\\": "tests/",
+            "DaggerModule\\": "tests/Unit/Module/Fixture/"
         }
     },
     "require-dev": {
