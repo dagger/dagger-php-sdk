@@ -24,6 +24,7 @@ abstract class AbstractInputObject implements Stringable
                 $objectString .= ', ';
             }
 
+            $value = QueryBuilder::stringLiterals($value);
             // Convert argument values to graphql string literal equivalent
             if (is_scalar($value)) {
                 // Convert scalar value to its literal in graphql
